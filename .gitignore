@@ -1,0 +1,40 @@
+# Binaries
+bin/
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+purl
+
+# Coverage
+*.out
+coverage.txt
+
+# Workspace
+go.work
+
+# Dependencies
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (may contain secrets)
+*.yaml
+*.yml
+!README.md
+
+# Terraform
+.terraform
+
+# Tofukit
+.debug
